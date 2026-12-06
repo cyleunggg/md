@@ -15,38 +15,38 @@
         "prizeInfo": [
             {
                 "name": "頭獎",
-                "amount": "-",
-                "tickets": "-"
+                "amount": "0",
+                "tickets": "沒有中獎注數"
             },
             {
                 "name": "二獎",
-                "amount": "$462,930",
+                "amount": "$462,930.00",
                 "tickets": "3.5注中獎"
             },
             {
                 "name": "三獎",
-                "amount": "$81,670",
+                "amount": "$81,670.00",
                 "tickets": "52.9注中獎"
             },
             {
                 "name": "四獎",
-                "amount": "$9,600",
-                "tickets": "固定派彩"
+                "amount": "$9,600.00",
+                "tickets": "126.5注中獎"
             },
             {
                 "name": "五獎",
-                "amount": "$640",
-                "tickets": "固定派彩"
+                "amount": "$640.00",
+                "tickets": "2,928.6注中獎"
             },
             {
                 "name": "六獎",
-                "amount": "$320",
-                "tickets": "固定派彩"
+                "amount": "$320.00",
+                "tickets": "4,205.4注中獎"
             },
             {
                 "name": "七獎",
-                "amount": "$40",
-                "tickets": "固定派彩"
+                "amount": "$40.00",
+                "tickets": "55,723.6注中獎"
             }
         ]
     },
@@ -202,5 +202,5 @@
             "ticketDeadline": "2026-12-08 21:15"
         }
     ],
-    "lastUpdated": "2026-12-05 23:00:36"
+    "lastUpdated": "2026-12-06 15:06:41"
 }
