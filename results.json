@@ -1,17 +1,17 @@
 {
     "latestDraw": {
-        "drawNumber": "26/128",
-        "drawDate": "2026-12-05",
-        "weekday": "星期六",
+        "drawNumber": "26/129",
+        "drawDate": "2026-12-08",
+        "weekday": "星期二",
         "numbers": [
-            "15",
-            "23",
-            "25",
-            "28",
-            "39",
-            "40"
+            "5",
+            "8",
+            "11",
+            "34",
+            "35",
+            "43"
         ],
-        "specialNumber": "29",
+        "specialNumber": "21",
         "prizeInfo": [
             {
                 "name": "頭獎",
@@ -20,13 +20,13 @@
             },
             {
                 "name": "二獎",
-                "amount": "$462,930",
-                "tickets": "3.5注中獎"
+                "amount": "$356,120",
+                "tickets": "5注中獎"
             },
             {
                 "name": "三獎",
-                "amount": "$81,670",
-                "tickets": "52.9注中獎"
+                "amount": "$49,200",
+                "tickets": "96.5注中獎"
             },
             {
                 "name": "四獎",
@@ -51,6 +51,20 @@
         ]
     },
     "historyDraws": [
+        {
+            "drawNumber": "26/129",
+            "drawDate": "2026-12-08",
+            "weekday": "星期二",
+            "numbers": [
+                "5",
+                "8",
+                "11",
+                "34",
+                "35",
+                "43"
+            ],
+            "specialNumber": "21"
+        },
         {
             "drawNumber": "26/128",
             "drawDate": "2026-12-05",
@@ -176,31 +190,17 @@
                 "46"
             ],
             "specialNumber": "13"
-        },
-        {
-            "drawNumber": "26/119",
-            "drawDate": "2026-11-10",
-            "weekday": "星期二",
-            "numbers": [
-                "3",
-                "11",
-                "13",
-                "15",
-                "17",
-                "24"
-            ],
-            "specialNumber": "19"
         }
     ],
     "upcomingDraws": [
         {
-            "drawNumber": "26/129",
+            "drawNumber": "26/130",
             "drawTitle": "",
-            "drawDate": "2026-12-08",
-            "weekday": "星期二",
-            "estimatedPrize": "$13,000,000",
-            "ticketDeadline": "2026-12-08 21:15"
+            "drawDate": "2026-12-10",
+            "weekday": "星期四",
+            "estimatedPrize": "$19,000,000",
+            "ticketDeadline": "2026-12-10 21:15"
         }
     ],
-    "lastUpdated": "2026-12-07 23:00:38"
+    "lastUpdated": "2026-12-08 23:00:37"
 }

@@ -1,6 +1,20 @@
 {
-    "lastUpdated": "2026-12-07 23:00:36",
+    "lastUpdated": "2026-12-08 23:00:37",
     "historyDraws": [
+        {
+            "drawNumber": "26/129",
+            "drawDate": "2026-12-08",
+            "weekday": "星期二",
+            "numbers": [
+                "5",
+                "8",
+                "11",
+                "34",
+                "35",
+                "43"
+            ],
+            "specialNumber": "21"
+        },
         {
             "drawNumber": "26/128",
             "drawDate": "2026-12-05",
@@ -2786,20 +2800,6 @@
                 "34"
             ],
             "specialNumber": "9"
-        },
-        {
-            "drawNumber": "25/054",
-            "drawDate": "2025-05-15",
-            "weekday": "星期四",
-            "numbers": [
-                "6",
-                "12",
-                "29",
-                "32",
-                "34",
-                "46"
-            ],
-            "specialNumber": "16"
         }
     ]
 }
