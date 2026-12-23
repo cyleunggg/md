@@ -195,11 +195,12 @@
     "upcomingDraws": [
         {
             "drawNumber": "26/136",
+            "drawTitle": "",
             "drawDate": "2026-12-24",
             "weekday": "星期四",
             "estimatedPrize": "$8,000,000",
             "ticketDeadline": "2026-12-24 21:15"
         }
     ],
-    "lastUpdated": "2026-12-22 23:00:36"
+    "lastUpdated": "2026-12-23 23:00:24"
 }
